@@ -8,19 +8,14 @@
 
 Next few days:
 
-Friday 6/13
-* Finish R0 Calculation
-* Lots of reading. 
-* Reintroduce R0 to IOProvider. 
-* Begin assembling prospectus materials, choosing prospectus scope.
-
-
 Saturday 6/14
-* Work on prospectus presentation
 * Simulation Studies (spatialSEIRFluTest)
+* Finish R0 Calculation
 
 
 Sunday 6/15
+* Begin assembling prospectus materials, choosing prospectus scope.
+* Work on prospectus presentation
 * OpenCL optimizations (vector data types)
 * Manuscript work (re-do TOC, chapter headings)
 * Explore alternate options for real data analysis
