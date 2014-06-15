@@ -8,14 +8,10 @@
 
 Next few days:
 
-Saturday 6/14
+Sunday 6/15
 * Simulation Studies (spatialSEIRFluTest)
 * Finish R0 Calculation
-
-
-Sunday 6/15
 * Begin assembling prospectus materials, choosing prospectus scope.
 * Work on prospectus presentation
-* OpenCL optimizations (vector data types)
 * Manuscript work (re-do TOC, chapter headings)
 * Explore alternate options for real data analysis
