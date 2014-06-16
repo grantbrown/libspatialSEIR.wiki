@@ -5,13 +5,3 @@
 5. Documentation Documentation Documentation (5a. learn how to use doxygen)
 6. Simulations and writeup stuff for prospectus (not really part of libspatialSEIR per-say)
 
-
-Next few days:
-
-Sunday 6/15
-* Simulation Studies (spatialSEIRFluTest)
-* Finish R0 Calculation
-* Begin assembling prospectus materials, choosing prospectus scope.
-* Work on prospectus presentation
-* Manuscript work (re-do TOC, chapter headings)
-* Explore alternate options for real data analysis
