@@ -7,12 +7,13 @@
 4. Figure out a robust way to "install" to the build directory, make R link to libraries there rather than installing to /usr/local/whatever 
     - Become CMake wizard
 5. Documentation Documentation Documentation (5a. learn how to use doxygen)
-    - Learn how to use doxygen, and document the C++ API
+    - Learn how to use doxygen, and document the C++ API (in progress)
     - Clean up and finish the R documentation (documentation warnings abound in R CMD check)
 6. Clean up Rcpp API. Specifically, factor out the following components:
     - Exposure Model. 
     - Reinfection Model.
     - Sampling Behavior
+        - use #define statements to standardize libspatialSEIR options.
 7. Standardize the runSimulation functions given in the scripts, add to the R package. 
 8. We really need a better set of generateProposal functions. Perhaps MLE based?
 9. Extend OpenCL mode to multiple sampling algorithms. 
