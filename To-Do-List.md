@@ -6,9 +6,7 @@
 3. Consider trimming down the embedded version of clBLAS
 4. Figure out a robust way to "install" to the build directory, make R link to libraries there rather than installing to /usr/local/whatever 
     - Become CMake wizard
-5. Documentation Documentation Documentation (5a. learn how to use doxygen)
-    - Learn how to use doxygen, and document the C++ API (in progress)
-    - Clean up and finish the R documentation (documentation warnings abound in R CMD check)
+5. More doxygen
 6. Clean up Rcpp API. Specifically, factor out the following components:
     - Exposure Model. 
     - Reinfection Model.
@@ -16,4 +14,6 @@
         - use #define statements to standardize libspatialSEIR options.
 7. Standardize the runSimulation functions given in the scripts, add to the R package. 
 8. We really need a better set of generateProposal functions. Perhaps MLE based?
-9. Extend OpenCL mode to multiple sampling algorithms. 
+9. Finish re-implementing the simulation functions to use the new "model" object.
+10. Implement additional data models, create applicable API.
+11. Extend OpenCL mode to multiple sampling algorithms. 
