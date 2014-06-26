@@ -6,6 +6,7 @@
 3. Consider trimming down the embedded version of clBLAS
 4. Figure out a robust way to "install" to the build directory, make R link to libraries there rather than installing to /usr/local/whatever 
     - Become CMake wizard
+    - Consider trying to write a script which creates a more distributable R package. 
 5. More doxygen
 6. Clean up Rcpp API. Specifically, factor out the following components:
     - Exposure Model. 
