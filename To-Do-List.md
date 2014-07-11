@@ -15,6 +15,5 @@
         - use #define statements to standardize libspatialSEIR options.
 7. Standardize the runSimulation functions given in the scripts, add to the R package. 
 8. We really need a better set of generateProposal functions. Perhaps MLE based?
-9. Finish re-implementing the simulation functions to use the new "model" object.
-10. Implement additional data models, create applicable API.
-11. Extend OpenCL mode to multiple sampling algorithms. 
+9. Implement additional data models, create applicable API.
+10. Extend OpenCL mode to multiple sampling algorithms. 
