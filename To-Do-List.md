@@ -1,6 +1,6 @@
 1. Figure out a robust way to "install" to the build directory, make R link to libraries there rather than installing to /usr/local/whatever 
     - Become CMake wizard
-    - Consider trying to write a script which creates a more distributable R package. 
+    - Working on compiling standalone R package, currently trying to wrap Rcpp::Rcout in a template to allow libspatialSEIR to build with and without R/Rcpp. Also should probably bundle an Eigen subrepository to simplify install process. 
 2. Implement basic reproductive number estimation.
     - Partially complete. Next generation matrix works, but currently pass to R for eigen analysis. Time to add some LAPACK, or get really familiar with level 3 BLAS. 
 3. Consider trimming down the embedded version of clBLAS
