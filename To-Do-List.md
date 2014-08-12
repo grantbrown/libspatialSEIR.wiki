@@ -1,6 +1,5 @@
 1. Figure out a robust way to "install" to the build directory, make R link to libraries there rather than installing to /usr/local/whatever 
-    - Become CMake wizard
-    - Working on compiling standalone R package
+    - This works now, so time to focus on making the CMakeLists.txt file able to deal with windows builds using the usual R toolset.
 2. Implement basic reproductive number estimation.
     - Partially complete. Add some eigen magic. 
 3. Consider trimming down the embedded version of clBLAS
