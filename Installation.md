@@ -11,9 +11,11 @@ The following packages are required:
 * r-base-core
 * r-base-dev
 
-These can be installed (if you have administrator access) by running:
+If you have administrator access, these can be installed by running:
 
     sudo apt-get install git cmake libboost-dev libboost-random-dev r-base-core r-base-dev
+
+If you do not have permission to install these dependencies, your best bet is to contact your system administrator. The package can be built without boost, relying instead on the underlying C code behind R, but this option is both more difficult to set up and slower to run.
 
 Next, you'll need to install the Rcpp R package. From the command line you can start R and install the package in the usual way:
 
