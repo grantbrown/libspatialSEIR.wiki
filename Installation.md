@@ -21,7 +21,7 @@ Next, you'll need to install the Rcpp R package. From the command line you can s
 
 Then you're ready to clone a copy of the libSpatialSEIR repository and install the associated R package. Change to the directory you'd like to create the libSpatialSEIR project folder in and type:
 
-    git clone https://github.com/grantbrown/libspatialSEIR.git
+    git clone https://github.com/grantbrown/libspatialSEIR.git --recursive
     cd libspatialSEIR/R/release_package
     ./install.sh
 
