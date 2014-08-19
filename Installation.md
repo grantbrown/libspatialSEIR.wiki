@@ -5,6 +5,7 @@ Ubuntu 14.04.1 - Tested @ [7f80f78](https://github.com/grantbrown/libspatialSEIR
 
 The following packages are required:
 * git
+* cmake
 * libboost-dev
 * libboost-random-dev
 * r-base-core
@@ -12,7 +13,7 @@ The following packages are required:
 
 These can be installed (if you have administrator access) by running:
 
-    sudo apt-get install git libboost-dev libboost-random-dev r-base-core r-base-dev
+    sudo apt-get install git cmake libboost-dev libboost-random-dev r-base-core r-base-dev
 
 Next, you'll need to install the Rcpp R package. From the command line you can start R and install the package in the usual way:
 
