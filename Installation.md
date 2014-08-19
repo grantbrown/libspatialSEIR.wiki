@@ -33,9 +33,9 @@ If everything went according to plan, you should be ready to use the library.
 2. Mac OSX
 ==============================
 
-To do
+Pending. 
 
 3. Windows
 ==============================
 
-To do
+I'm currently setting up a virtual machine for Windows 7 and 8, so instructions should be available in the next few days. 
