@@ -28,7 +28,7 @@ Then you're ready to clone a copy of the libSpatialSEIR repository and install t
     cd libspatialSEIR/R/release_package
     ./install.sh
 
-If everything went according to plan, you should be ready to use the library.
+If everything went according to plan, you should be ready to use the library. Note that if you later pull additional changes from the repository, you'll need to remove the libspatialSEIR/R/release_package/src folder before running the installation script again. 
 
 2. Mac OSX
 ==============================
