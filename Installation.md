@@ -1,6 +1,6 @@
 1. Linux
 ==============================
-Ubuntu 14.04.1 - Tested @ [7f80f78](https://github.com/grantbrown/libspatialSEIR/commit/7f80f785e6138f863f04fd085396b4c4e7f15171#diff-d41d8cd98f00b204e9800998ecf8427e)
+Ubuntu 14.04.1 - Tested @ [7a2b7d59](https://github.com/grantbrown/libspatialSEIR/commit/7a2b7d59158dde4b6f823079dfadd68af52676fb)
 -------------------------------------------------------------------------------------
 
 The following packages are required:
@@ -38,4 +38,4 @@ Pending.
 3. Windows
 ==============================
 
-I'm currently setting up a virtual machine for Windows 7 and 8, so instructions should be available in the next few days. 
+Pending 
