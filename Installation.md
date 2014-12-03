@@ -17,10 +17,10 @@ If you have administrator access, these can be installed by running:
 
 If you do not have permission to install these dependencies, your best bet is to contact your system administrator. The package can be built without boost, relying instead on the underlying C code behind R, but this option is both more difficult to set up and slower to run.
 
-Next, you'll need to install the Rcpp R package. From the command line you can start R and install the package in the usual way:
+Next, you'll need to install the Rcpp and coda R packages. From the command line you can start R and install the packages in the usual way:
 
     R
-    >install.packages("Rcpp")
+    >install.packages(c("Rcpp", "coda"))
 
 Then you're ready to clone a copy of the libSpatialSEIR repository and install the associated R package. Change to the directory you'd like to create the libSpatialSEIR project folder in and type:
 
@@ -46,9 +46,9 @@ Next, make sure that you have the most recent version of R installed. [Here's](h
 
 With R installed, you'll need to install a version of Rtools, which are additional tools which enable the building of R and its associated packages. [Here's](http://cran.r-project.org/bin/windows/Rtools/Rtools31.exe) the Rtools binary for the above version of R. More information can be found [here](http://cran.r-project.org/bin/windows/Rtools/). During the installation, check the box in the "Select Additional Tasks" tab which is labeled "Edit the system Path". 
 
-The next step is to install Rcpp. Open R, and type:
+The next step is to install the Rcpp and coda libraries. Open R, and type:
 
-    install.packages("Rcpp")
+    install.packages(c("Rcpp", "coda"))
 
 Next, we need to clone a copy of the libSpatialSEIR repository. Once the Windows version is finalized, I'll simply provide a zip file which will avoid the need for this step. Open "git bash" from the start menu. Change directiory to the location where you'd like to save the libSpatialSEIR source files. If you don't know how to do this, just type:
 
