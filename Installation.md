@@ -44,7 +44,7 @@ The first step is to download git from [this site](http://git-scm.com/). Just ke
 
 Next, make sure that you have the most recent version of R installed. [Here's](http://cran.r-project.org/bin/windows/base/R-3.1.1-win.exe) a link to the 3.1.1 Windows binary. 
 
-With R installed, you'll need to install a version of Rtools, which are additional tools which enable the building of R and its associated packages. [Here's](http://cran.r-project.org/bin/windows/Rtools/Rtools31.exe) the Rtools binary for the above version of R. More information can be found [here](http://cran.r-project.org/bin/windows/Rtools/). During the installation, check the box in the "Select Additional Tasks" tab which is labeled "Edit the system Path". 
+With R installed, you'll need to install a version of Rtools, which are additional tools which enable the building of R and its associated packages. [Here's](http://cran.r-project.org/bin/windows/Rtools/Rtools31.exe) the Rtools binary for the above version of R. More information can be found [here](http://cran.r-project.org/bin/windows/Rtools/). During the installation, check the box in the "Select Additional Tasks" tab which is labeled "Edit the system Path". Make sure that the path value includes the Rtools binary folders. 
 
 The next step is to install the Rcpp and coda libraries. Open R, and type:
 
